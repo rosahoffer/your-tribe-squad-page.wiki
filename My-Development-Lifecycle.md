@@ -22,7 +22,7 @@
 
 Aan de hand van de breakdownschets van Ralph en Demi zijn we begonnen met bouwen in HTML.
 
-* Ik heb voor ons ontwerp een CSS-opmaak gevonden op internet.
+* Ik heb voor ons ontwerp een CSS-opmaak gevonden voor de puzzelstukjes vorm op internet.
 * Ik heb in de HTML een aantal linkjes van onze klasgenoten toegevoegd aan de overzichtspagina.
 
 ### Integreren 
