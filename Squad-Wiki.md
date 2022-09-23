@@ -1,1 +1,1 @@
-https://github.com/Sascha-davidson/your-tribe-squad-page/wiki
+[Check hier de wiki van het complete teamproces](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki)
