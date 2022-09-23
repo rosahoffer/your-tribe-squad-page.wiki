@@ -1,0 +1,1 @@
+https://github.com/Sascha-davidson/your-tribe-squad-page/wiki
